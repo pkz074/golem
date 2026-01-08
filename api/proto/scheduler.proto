@@ -1,0 +1,52 @@
+syntax = "proto3";
+package scheduler;
+
+option go_package = "github.com/pkz074/golem/api/proto";
+
+service Scheduler {
+
+  rpc ConnectWorker (WorkerConnectRequest) returns (stream TaskEvent);
+
+  rpc ReportTaskStatus (TaskStatusRequest) returns (Empty);
+
+  rpc SubmitTask (SubmitTaskRequest) returns (SubmitTaskResponse);
+
+
+}
+
+message Empty {}
+
+message WorkerConnectRequest {
+  string worker_id = 1;
+  int32 cpu_cores = 2;
+}
+
+message TaskEvent {
+
+  string task_id = 1;
+  string task_type = 2;
+  bytes payload = 3;
+
+}
+
+message TaskStatusRequest {
+  string task_id = 1;
+  string worker_id = 2;
+  enum Status {
+    UNKNOWN = 0;
+    COMPLETED = 1;
+    FAILED = 2;
+  }
+  Status status = 3;
+  string error_message = 4; // If failed
+}
+
+message SubmitTaskRequest {
+  string type = 1;
+  bytes payload = 2;
+}
+
+message SubmitTaskResponse {
+  string task_id = 1;
+  string status = 2;
+}

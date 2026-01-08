@@ -1,0 +1,20 @@
+# Dockerfile.coordinator
+FROM golang:1.25-alpine AS builder
+
+WORKDIR /app
+
+# Download dependencies first (caching layers)
+COPY go.mod go.sum ./
+RUN go mod download
+
+# Copy source and build
+COPY . .
+RUN go build -o coordinator cmd/coordinator/main.go
+
+# Minimal runner image
+FROM alpine:latest
+WORKDIR /root/
+COPY --from=builder /app/coordinator .
+
+EXPOSE 50051
+CMD ["./coordinator"]

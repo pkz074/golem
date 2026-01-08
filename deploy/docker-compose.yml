@@ -1,0 +1,42 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: golem_db
+    environment:
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=golem_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  coordinator:
+    build:
+      context: ..
+      dockerfile: Dockerfile.coordinator
+    container_name: golem_coordinator
+    ports:
+      - "50051:50051"
+    environment:
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_USER=user
+      - DB_PASSWORD=password
+      - DB_NAME=golem_db
+    depends_on:
+      - postgres
+    restart: always
+
+  worker:
+    build:
+      context: ..
+      dockerfile: Dockerfile.worker
+    environment:
+      - COORDINATOR_HOST=coordinator
+    depends_on:
+      - coordinator
+    restart: always
+
+volumes:
+  postgres_data:

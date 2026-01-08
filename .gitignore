@@ -1,0 +1,16 @@
+# Binaries
+/coordinator
+/worker
+/main.exe
+*.exe
+*.dll
+
+# IDEs
+.idea/
+.vscode/
+
+# Environment
+.env
+
+# Docker
+postgres_data/
