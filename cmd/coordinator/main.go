@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"log"
 	"net"
+	"net/http"
 	"os"
 
 	_ "github.com/jackc/pgx/v5/stdlib"
@@ -12,6 +13,7 @@ import (
 	"github.com/pkz074/golem/internal/adapters/grpc"
 	"github.com/pkz074/golem/internal/adapters/repository/postgres"
 	"github.com/pkz074/golem/internal/core/services"
+	"github.com/prometheus/client_golang/prometheus/promhttp"
 	googleGrpc "google.golang.org/grpc"
 )
 
@@ -38,6 +40,16 @@ func main() {
 	taskRepo := postgres.NewTaskRepository(db)
 	schedulerService := services.NewSchedulerService(taskRepo)
 	grpcHandler := grpc.NewGRPCHandler(schedulerService)
+
+	go func() {
+
+		http.Handle("/metrics", promhttp.Handler())
+		log.Println("Metrics listening on :9090")
+
+		if err := http.ListenAndServe(":9090", nil); err != nil {
+			log.Fatalf("failed to start metrics server: %v", err)
+		}
+	}()
 
 	lis, err := net.Listen("tcp", ":50051")
 	if err != nil {

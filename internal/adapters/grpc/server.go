@@ -7,6 +7,7 @@ import (
 
 	"github.com/pkz074/golem/api/proto"
 	"github.com/pkz074/golem/internal/core/ports"
+	"github.com/prometheus/client_golang/prometheus"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )
@@ -21,6 +22,8 @@ func NewGRPCHandler(service ports.TaskService) *GRPCHandler {
 	return &GRPCHandler{service: service}
 }
 func (h *GRPCHandler) SubmitTask(ctx context.Context, req *proto.SubmitTaskRequest) (*proto.SubmitTaskResponse, error) {
+
+	tasksReceived.Inc()
 
 	if req.Type == "" {
 		return nil, status.Error(codes.InvalidArgument, "task type is required")
@@ -89,4 +92,15 @@ func (h *GRPCHandler) ReportTaskStatus(ctx context.Context, req *proto.TaskStatu
 	}
 
 	return &proto.Empty{}, nil
+}
+
+var (
+	tasksReceived = prometheus.NewCounter(prometheus.CounterOpts{
+		Name: "golem_tasks_received_total",
+		Help: "Total number of tasks received",
+	})
+)
+
+func init() {
+	prometheus.MustRegister(tasksReceived)
 }

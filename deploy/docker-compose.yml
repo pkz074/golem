@@ -1,15 +1,19 @@
 services:
-  postgres:
+  db:
     image: postgres:15-alpine
     container_name: golem_db
     environment:
-      - POSTGRES_USER=user
-      - POSTGRES_PASSWORD=password
-      - POSTGRES_DB=golem_db
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: golem_db
     ports:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
+      - ../migrations:/docker-entrypoint-initdb.d
+    networks:
+      - golem-network
+
 
   coordinator:
     build:
@@ -17,26 +21,45 @@ services:
       dockerfile: Dockerfile.coordinator
     container_name: golem_coordinator
     ports:
-      - "50051:50051"
+      - "50051:50051" 
+      - "9090:9090"  
     environment:
-      - DB_HOST=postgres
-      - DB_PORT=5432
+      - DB_HOST=db
       - DB_USER=user
       - DB_PASSWORD=password
       - DB_NAME=golem_db
     depends_on:
-      - postgres
-    restart: always
+      - db
+    networks:
+      - golem-network
 
-  worker:
-    build:
-      context: ..
-      dockerfile: Dockerfile.worker
+
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: golem_prometheus
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      - "9091:9090"
+    networks:
+      - golem-network
+
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: golem_grafana
+    ports:
+      - "3000:3000"
     environment:
-      - COORDINATOR_HOST=coordinator
+      - GF_SECURITY_ADMIN_PASSWORD=admin 
     depends_on:
-      - coordinator
-    restart: always
+      - prometheus
+    networks:
+      - golem-network
+
+networks:
+  golem-network:
+    driver: bridge
 
 volumes:
   postgres_data:

@@ -1,16 +1,20 @@
 # Binaries
 /coordinator
 /worker
-/main.exe
+/cli
+/main
 *.exe
-*.dll
+*.test
 
-# IDEs
-.idea/
+# OS Specific
+.DS_Store
 .vscode/
+.idea/
 
-# Environment
-.env
-
-# Docker
+# Docker volumes
 postgres_data/
+prometheus_data/
+grafana_data/
+
+# Environment files
+.env
