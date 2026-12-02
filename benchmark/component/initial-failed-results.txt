@@ -1,0 +1,58 @@
+fff7a7c1541173ff4c1b894a770d84168c419558
+go version go1.26.3 linux/amd64
+         server_version         
+--------------------------------
+ 17.12 (Debian 17.12-0+deb13u1)
+(1 row)
+
+ synchronous_commit 
+--------------------
+ on
+(1 row)
+
+ fsync 
+-------
+ on
+(1 row)
+
+goos: linux
+goarch: amd64
+pkg: github.com/pkz074/golem/benchmark
+cpu: AMD EPYC 9V45 96-Core Processor                
+BenchmarkPostgresTaskLifecycle     	    8563	    120984 ns/op	    3032 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle     	    8067	    111871 ns/op	    3032 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle     	    9260	    123210 ns/op	    3032 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle     	    8305	    126790 ns/op	    3032 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle     	    6144	    156380 ns/op	    3033 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle-4   	--- FAIL: BenchmarkPostgresTaskLifecycle-4
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:73: completed 6408 of 6410 tasks: <nil>
+BenchmarkPostgresTaskLifecycle-4   	--- FAIL: BenchmarkPostgresTaskLifecycle-4
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:73: completed 6173 of 6176 tasks: <nil>
+BenchmarkPostgresTaskLifecycle-4   	--- FAIL: BenchmarkPostgresTaskLifecycle-4
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:73: completed 99 of 100 tasks: <nil>
+BenchmarkPostgresTaskLifecycle-4   	--- FAIL: BenchmarkPostgresTaskLifecycle-4
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:73: completed 8021 of 8022 tasks: <nil>
+BenchmarkPostgresTaskLifecycle-4   	--- FAIL: BenchmarkPostgresTaskLifecycle-4
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:60: claim failed: <nil>
+    postgres_test.go:73: completed 8791 of 8794 tasks: <nil>
+BenchmarkSubmitService             	 7265774	       119.0 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService             	 7848451	       129.6 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService             	 6005001	       141.8 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService             	 7477495	       121.2 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService             	 7199254	       126.1 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	12546246	        67.40 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	14294661	        64.76 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	12839576	        58.78 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	16573983	        63.64 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	14025902	        65.07 ns/op	     144 B/op	       1 allocs/op
+PASS
+ok  	github.com/pkz074/golem/benchmark	20.776s

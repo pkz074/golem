@@ -7,10 +7,15 @@ services:
       POSTGRES_PASSWORD: password
       POSTGRES_DB: golem_db
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ../migrations:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "user", "-d", "golem_db"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
     networks:
       - golem-network
 
@@ -21,15 +26,13 @@ services:
       dockerfile: Dockerfile.coordinator
     container_name: golem_coordinator
     ports:
-      - "50051:50051" 
-      - "9090:9090"  
+      - "127.0.0.1:50051:50051"
+      - "127.0.0.1:9090:9090"
     environment:
       - DB_HOST=db
-      - DB_USER=user
-      - DB_PASSWORD=password
-      - DB_NAME=golem_db
     depends_on:
-      - db
+      db:
+        condition: service_healthy
     networks:
       - golem-network
 
@@ -40,7 +43,7 @@ services:
     volumes:
       - ./prometheus.yml:/etc/prometheus/prometheus.yml
     ports:
-      - "9091:9090"
+      - "127.0.0.1:9091:9090"
     networks:
       - golem-network
 
@@ -49,9 +52,9 @@ services:
     image: grafana/grafana:latest
     container_name: golem_grafana
     ports:
-      - "3000:3000"
+      - "127.0.0.1:3000:3000"
     environment:
-      - GF_SECURITY_ADMIN_PASSWORD=admin 
+      - GF_SECURITY_ADMIN_PASSWORD=admin
     depends_on:
       - prometheus
     networks:
