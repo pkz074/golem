@@ -2,23 +2,33 @@ package grpc
 
 import (
 	"context"
-	"fmt"
+	"errors"
+	"log"
 	"time"
 
+	"github.com/google/uuid"
 	"github.com/pkz074/golem/api/proto"
-	"github.com/pkz074/golem/internal/core/ports"
+	"github.com/pkz074/golem/internal/core/domain"
 	"github.com/prometheus/client_golang/prometheus"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )
 
+type scheduler interface {
+	Submit(context.Context, string, []byte) (*domain.Task, error)
+	Claim(context.Context, string) (*domain.Task, error)
+	Acknowledge(context.Context, string, string, string) error
+	Renew(context.Context, string, string, string) error
+	Finish(context.Context, string, string, string, domain.TaskStatus) error
+}
+
 type GRPCHandler struct {
-	service ports.TaskService
+	service scheduler
 	// ensure forward compatibility if the proto changes
 	proto.UnimplementedSchedulerServer
 }
 
-func NewGRPCHandler(service ports.TaskService) *GRPCHandler {
+func NewGRPCHandler(service scheduler) *GRPCHandler {
 	return &GRPCHandler{service: service}
 }
 func (h *GRPCHandler) SubmitTask(ctx context.Context, req *proto.SubmitTaskRequest) (*proto.SubmitTaskResponse, error) {
@@ -31,7 +41,7 @@ func (h *GRPCHandler) SubmitTask(ctx context.Context, req *proto.SubmitTaskReque
 
 	task, err := h.service.Submit(ctx, req.Type, req.Payload)
 	if err != nil {
-		fmt.Printf("FAILED TO SUBMIT TASK: %v\n", err)
+		log.Printf("submit task: %v", err)
 		return nil, status.Error(codes.Internal, "failed to submit task")
 	}
 
@@ -41,56 +51,69 @@ func (h *GRPCHandler) SubmitTask(ctx context.Context, req *proto.SubmitTaskReque
 	}, nil
 }
 
-// ConnectWorker is the "Streaming" RPC.
-// It keeps the connection open and PUSHES tasks to the worker.
+// ConnectWorker is a long poll with one delivery per stream. A worker requests
+// another stream only after finishing its current task.
 func (h *GRPCHandler) ConnectWorker(req *proto.WorkerConnectRequest, stream proto.Scheduler_ConnectWorkerServer) error {
-	workerID := req.WorkerId
-	fmt.Printf("ConnectWorker with worker id %s\n", workerID)
-
-	// Until it disconnects
-	for {
-		task, err := h.service.FetchNextTask(stream.Context(), workerID)
-		if err != nil {
-			time.Sleep(2 * time.Second)
-			continue
-		}
-		if task == nil {
-			time.Sleep(1 * time.Second)
-			continue
-		}
-
-		err = stream.Send(&proto.TaskEvent{
-			TaskId:   task.ID,
-			TaskType: task.Type,
-			Payload:  task.Payload,
-		})
-		if err != nil {
-			fmt.Printf("FAILED TO SEND TASK: %v\n", err)
-			return err
-		}
-		fmt.Printf("sent task event: %v\n", workerID)
+	if req.WorkerId == "" {
+		return status.Error(codes.InvalidArgument, "worker ID is required")
 	}
-
+	if !req.LeaseProtocol {
+		return status.Error(codes.FailedPrecondition, "worker must support attempt leases")
+	}
+	ctx := stream.Context()
+	ticker := time.NewTicker(100 * time.Millisecond)
+	defer ticker.Stop()
+	for {
+		task, err := h.service.Claim(ctx, req.WorkerId)
+		if err != nil {
+			if ctx.Err() != nil {
+				return status.FromContextError(ctx.Err()).Err()
+			}
+			log.Printf("claim task: %v", err)
+			return status.Error(codes.Unavailable, "claim failed")
+		}
+		if task != nil {
+			return stream.Send(&proto.TaskEvent{
+				TaskId: task.ID, TaskType: task.Type, Payload: task.Payload,
+				AttemptToken: task.AttemptToken, Attempt: int32(task.Attempt),
+			})
+		}
+		select {
+		case <-ctx.Done():
+			return status.FromContextError(ctx.Err()).Err()
+		case <-ticker.C:
+		}
+	}
 }
 
 func (h *GRPCHandler) ReportTaskStatus(ctx context.Context, req *proto.TaskStatusRequest) (*proto.Empty, error) {
+	if _, err := uuid.Parse(req.TaskId); err != nil {
+		return nil, status.Error(codes.InvalidArgument, "invalid task ID")
+	}
+	if _, err := uuid.Parse(req.AttemptToken); err != nil || req.WorkerId == "" {
+		return nil, status.Error(codes.InvalidArgument, "worker ID and attempt token are required")
+	}
+	id, worker, token := req.TaskId, req.WorkerId, req.AttemptToken
 	var err error
-
 	switch req.Status {
+	case proto.TaskStatusRequest_STARTED:
+		err = h.service.Acknowledge(ctx, id, worker, token)
+	case proto.TaskStatusRequest_RENEW:
+		err = h.service.Renew(ctx, id, worker, token)
 	case proto.TaskStatusRequest_COMPLETED:
-		err = h.service.CompleteTask(ctx, req.TaskId, req.WorkerId)
-
+		err = h.service.Finish(ctx, id, worker, token, domain.TaskStatusCompleted)
 	case proto.TaskStatusRequest_FAILED:
-		err = h.service.FailTask(ctx, req.TaskId, req.WorkerId, req.ErrorMessage)
-
+		err = h.service.Finish(ctx, id, worker, token, domain.TaskStatusFailed)
 	default:
 		return nil, status.Error(codes.InvalidArgument, "unknown task status")
 	}
+	if errors.Is(err, domain.ErrStaleAttempt) {
+		return nil, status.Error(codes.FailedPrecondition, err.Error())
+	}
 	if err != nil {
-		fmt.Printf("FAILED TO REPORT STATUS: %v\n", err)
+		log.Printf("report task status: %v", err)
 		return nil, status.Error(codes.Internal, "failed to report task status")
 	}
-
 	return &proto.Empty{}, nil
 }
 
