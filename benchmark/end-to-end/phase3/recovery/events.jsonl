@@ -1,0 +1,272 @@
+{"worker_or_coordinator_log":{"Process":"coordinator","Line":"2026/12/02 16:33:00 Connected to database","At":"2026-12-02T16:33:00.782690491-05:00"}}
+{"worker_or_coordinator_log":{"Process":"coordinator","Line":"2026/12/02 16:33:00 Metrics listening on :9090","At":"2026-12-02T16:33:00.784541037-05:00"}}
+{"worker_or_coordinator_log":{"Process":"coordinator","Line":"2026/12/02 16:33:00 Coordinator running on port 50051...","At":"2026-12-02T16:33:00.784928977-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-1-victim","Line":"2026/12/02 16:33:02 Starting worker worker-6c4e7a2b...","At":"2026-12-02T16:33:02.796340721-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-1-victim","Line":"2026/12/02 16:33:02 Worker worker-6c4e7a2b connected to localhost:50051","At":"2026-12-02T16:33:02.796411647-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-1-victim","Line":"2026/12/02 16:33:04 Received Task: 0460b204-8ab0-4b82-9beb-70b6b1053ae8 (Type: benchmark, attempt: 1)","At":"2026-12-02T16:33:04.30019471-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-1-replacement","Line":"2026/12/02 16:33:04 Starting worker worker-8ceafffb...","At":"2026-12-02T16:33:04.310924788-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-1-replacement","Line":"2026/12/02 16:33:04 Worker worker-8ceafffb connected to localhost:50051","At":"2026-12-02T16:33:04.311019179-05:00"}}
+{"at":"2026-12-02T16:33:05.320986467-05:00","connections":1,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:05.321025556-05:00","connections":1,"event":"none","pg_wait_sample":"failure-1","state":"active","type":"none"}
+{"worker_or_coordinator_log":{"Process":"failure-1-replacement","Line":"2026/12/02 16:33:05 Received Task: 5f6d0546-d759-4b3c-a84d-1a7dbca1ec29 (Type: benchmark, attempt: 1)","At":"2026-12-02T16:33:05.326726553-05:00"}}
+{"at":"2026-12-02T16:33:05.523978985-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:05.726618832-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:05.930068748-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:06.132826325-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:06.335105735-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:06.540132929-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:06.742704567-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:06.945101106-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:07.147405257-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:07.349593754-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:07.551836086-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:07.753867711-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:07.956029356-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:08.158522307-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:08.360656992-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:08.569646402-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:08.773091205-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:08.975357367-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:09.178238313-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:09.381182256-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:09.583067408-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:09.785344416-05:00","connections":1,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:09.78540711-05:00","connections":1,"event":"none","pg_wait_sample":"failure-1","state":"active","type":"none"}
+{"at":"2026-12-02T16:33:09.987691157-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:10.189841373-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:10.39256842-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:10.594979557-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:10.802750642-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:11.005445864-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:11.207818486-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:11.410223645-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:11.612463645-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:11.814981627-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:12.017101975-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:12.219544742-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:12.421539055-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:12.626714812-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:12.834618316-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:13.036845365-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:13.239089042-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"worker_or_coordinator_log":{"Process":"failure-1-replacement","Line":"2026/12/02 16:33:13 Task completed successfully: 5f6d0546-d759-4b3c-a84d-1a7dbca1ec29 (attempt: 1)","At":"2026-12-02T16:33:13.329454032-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-1-replacement","Line":"2026/12/02 16:33:13 Received Task: 0460b204-8ab0-4b82-9beb-70b6b1053ae8 (Type: benchmark, attempt: 2)","At":"2026-12-02T16:33:13.331365301-05:00"}}
+{"at":"2026-12-02T16:33:13.441970435-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:13.6441659-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:13.846303738-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:14.048366327-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:14.250676067-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:14.452747555-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:14.654694912-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:14.868983731-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:15.072534967-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:15.276530164-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:15.483060434-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:15.688588609-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:15.893566992-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:16.095861435-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:16.297968455-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:16.500188731-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:16.7031004-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:16.912176416-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:17.11513339-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:17.317793096-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:17.520158121-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:17.722556529-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:17.924713037-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:18.127043665-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:18.329455823-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:18.532163288-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:18.735032287-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:18.943210315-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:19.145497938-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:19.347954296-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:19.550153017-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:19.752875551-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:19.954973844-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:20.157465218-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:20.359601734-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:20.561846217-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:20.767326626-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:20.969664179-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:21.171829517-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-1","state":"idle","type":"Client"}
+{"worker_or_coordinator_log":{"Process":"failure-1-replacement","Line":"2026/12/02 16:33:21 Task completed successfully: 0460b204-8ab0-4b82-9beb-70b6b1053ae8 (attempt: 2)","At":"2026-12-02T16:33:21.332883527-05:00"}}
+{"failure_trial":"failure-1","kill_confirmed":"2026-12-02T16:33:04.308095179-05:00","observation_s":17.026079822,"tasks":[{"Label":"failure-1-interrupted","ID":"0460b204-8ab0-4b82-9beb-70b6b1053ae8","Status":"COMPLETED","WorkerID":"worker-8ceafffb","Submission":"2026-12-02T16:33:04.293991868-05:00","Acknowledged":"2026-12-02T16:33:04.29632846-05:00","AcknowledgedID":"0460b204-8ab0-4b82-9beb-70b6b1053ae8","Attempt":2,"Starts":["2026-12-02T16:33:04.30019471-05:00","2026-12-02T16:33:13.331365301-05:00"],"Completions":["2026-12-02T16:33:21.332883527-05:00"],"StartProcesses":["failure-1-victim","failure-1-replacement"]},{"Label":"failure-1-control","ID":"5f6d0546-d759-4b3c-a84d-1a7dbca1ec29","Status":"COMPLETED","WorkerID":"worker-8ceafffb","Submission":"2026-12-02T16:33:05.310682152-05:00","Acknowledged":"2026-12-02T16:33:05.31473453-05:00","AcknowledgedID":"5f6d0546-d759-4b3c-a84d-1a7dbca1ec29","Attempt":1,"Starts":["2026-12-02T16:33:05.326726553-05:00"],"Completions":["2026-12-02T16:33:13.329454032-05:00"],"StartProcesses":["failure-1-replacement"]}]}
+{"worker_or_coordinator_log":{"Process":"failure-2-victim","Line":"2026/12/02 16:33:21 Starting worker worker-28776f07...","At":"2026-12-02T16:33:21.346141856-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-2-victim","Line":"2026/12/02 16:33:21 Worker worker-28776f07 connected to localhost:50051","At":"2026-12-02T16:33:21.346275487-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-2-victim","Line":"2026/12/02 16:33:22 Received Task: d0552a68-8318-444f-ba00-8b5e70217c51 (Type: benchmark, attempt: 1)","At":"2026-12-02T16:33:22.849000429-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-2-replacement","Line":"2026/12/02 16:33:22 Starting worker worker-2906f2e0...","At":"2026-12-02T16:33:22.855609476-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-2-replacement","Line":"2026/12/02 16:33:22 Worker worker-2906f2e0 connected to localhost:50051","At":"2026-12-02T16:33:22.855645871-05:00"}}
+{"at":"2026-12-02T16:33:23.852882722-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"worker_or_coordinator_log":{"Process":"failure-2-replacement","Line":"2026/12/02 16:33:23 Received Task: b955cfd5-7bf9-4f03-bb97-39b5bcedfa6b (Type: benchmark, attempt: 1)","At":"2026-12-02T16:33:23.85876011-05:00"}}
+{"at":"2026-12-02T16:33:24.056777171-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:24.258811694-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:24.461033127-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:24.663021089-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:24.866951606-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:25.069107901-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:25.270915493-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:25.473500956-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:25.676140125-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:25.878490656-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:26.080677891-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:26.282601883-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:26.484584398-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:26.686493893-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:26.888548538-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:27.090333964-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:27.2919891-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:27.493916123-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:27.695691999-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:27.897363683-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:28.101017079-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:28.303489116-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:28.505223331-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:28.706663895-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:28.908505765-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:29.110025564-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:29.311560694-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:29.513335924-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:29.714857346-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:29.916498645-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:30.117990112-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:30.319653793-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:30.521318627-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:30.723176081-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:30.925743206-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:31.127703452-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:31.329931779-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:31.532124059-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:31.734100128-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"worker_or_coordinator_log":{"Process":"failure-2-replacement","Line":"2026/12/02 16:33:31 Task completed successfully: b955cfd5-7bf9-4f03-bb97-39b5bcedfa6b (attempt: 1)","At":"2026-12-02T16:33:31.860266553-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-2-replacement","Line":"2026/12/02 16:33:31 Received Task: d0552a68-8318-444f-ba00-8b5e70217c51 (Type: benchmark, attempt: 2)","At":"2026-12-02T16:33:31.861093219-05:00"}}
+{"at":"2026-12-02T16:33:31.935770673-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:32.137662502-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:32.339568789-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:32.543066354-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:32.745269238-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:32.947175433-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:33.149360145-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:33.352285143-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:33.554540194-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:33.756461272-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:33.958674838-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:34.160901393-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:34.363431865-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:34.565989168-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:34.769294068-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:34.972465086-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:35.175429469-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:35.379101833-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:35.582457617-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:35.786957963-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:35.990526835-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:36.196418282-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:36.401702185-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:36.604505186-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:36.807308002-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:37.016638627-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:37.219520609-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:37.422339358-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:37.624423116-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:37.826941898-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:38.030111345-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:38.234952119-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:38.439045644-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:38.642131793-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:38.84557177-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:39.055500368-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:39.258504024-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:39.461497953-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:39.664598301-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-2","state":"idle","type":"Client"}
+{"worker_or_coordinator_log":{"Process":"failure-2-replacement","Line":"2026/12/02 16:33:39 Task completed successfully: d0552a68-8318-444f-ba00-8b5e70217c51 (attempt: 2)","At":"2026-12-02T16:33:39.862519428-05:00"}}
+{"failure_trial":"failure-2","kill_confirmed":"2026-12-02T16:33:22.850815887-05:00","observation_s":17.01707375,"tasks":[{"Label":"failure-2-interrupted","ID":"d0552a68-8318-444f-ba00-8b5e70217c51","Status":"COMPLETED","WorkerID":"worker-2906f2e0","Submission":"2026-12-02T16:33:22.838426254-05:00","Acknowledged":"2026-12-02T16:33:22.839335806-05:00","AcknowledgedID":"d0552a68-8318-444f-ba00-8b5e70217c51","Attempt":2,"Starts":["2026-12-02T16:33:22.849000429-05:00","2026-12-02T16:33:31.861093219-05:00"],"Completions":["2026-12-02T16:33:39.862519428-05:00"],"StartProcesses":["failure-2-victim","failure-2-replacement"]},{"Label":"failure-2-control","ID":"b955cfd5-7bf9-4f03-bb97-39b5bcedfa6b","Status":"COMPLETED","WorkerID":"worker-2906f2e0","Submission":"2026-12-02T16:33:23.851325324-05:00","Acknowledged":"2026-12-02T16:33:23.852281112-05:00","AcknowledgedID":"b955cfd5-7bf9-4f03-bb97-39b5bcedfa6b","Attempt":1,"Starts":["2026-12-02T16:33:23.85876011-05:00"],"Completions":["2026-12-02T16:33:31.860266553-05:00"],"StartProcesses":["failure-2-replacement"]}]}
+{"worker_or_coordinator_log":{"Process":"failure-3-victim","Line":"2026/12/02 16:33:39 Starting worker worker-8c892b0b...","At":"2026-12-02T16:33:39.873834049-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-3-victim","Line":"2026/12/02 16:33:39 Worker worker-8c892b0b connected to localhost:50051","At":"2026-12-02T16:33:39.873868831-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-3-victim","Line":"2026/12/02 16:33:41 Received Task: dd4f2b80-f8eb-4ce5-b867-cc5e432a9744 (Type: benchmark, attempt: 1)","At":"2026-12-02T16:33:41.37924216-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-3-replacement","Line":"2026/12/02 16:33:41 Starting worker worker-8cce2741...","At":"2026-12-02T16:33:41.389467924-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-3-replacement","Line":"2026/12/02 16:33:41 Worker worker-8cce2741 connected to localhost:50051","At":"2026-12-02T16:33:41.389508945-05:00"}}
+{"at":"2026-12-02T16:33:42.389005202-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"worker_or_coordinator_log":{"Process":"failure-3-replacement","Line":"2026/12/02 16:33:42 Received Task: 4ee06351-ae48-4ba6-add2-1ace8c646b16 (Type: benchmark, attempt: 1)","At":"2026-12-02T16:33:42.391958548-05:00"}}
+{"at":"2026-12-02T16:33:42.591627105-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:42.794495189-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:42.996728431-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:43.19894526-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:43.403982345-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:43.610014489-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:43.81217435-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:44.015192645-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:44.217592542-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:44.42026983-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:44.622899453-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:44.826875807-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:45.029007087-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:45.231180034-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:45.433831094-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:45.636830463-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:45.839189284-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:46.041337033-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:46.244528122-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:46.446919468-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:46.649673287-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:46.852145224-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:47.054093614-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:47.256271341-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:47.458728072-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:47.661292953-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:47.863969126-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:48.066044351-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:48.268220883-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:48.473458825-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:48.675696965-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:48.878005136-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:49.080562419-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:49.282948715-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:49.485323384-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:49.687547313-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:49.889741929-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:50.091943858-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:50.294328585-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"worker_or_coordinator_log":{"Process":"failure-3-replacement","Line":"2026/12/02 16:33:50 Task completed successfully: 4ee06351-ae48-4ba6-add2-1ace8c646b16 (attempt: 1)","At":"2026-12-02T16:33:50.397766599-05:00"}}
+{"worker_or_coordinator_log":{"Process":"failure-3-replacement","Line":"2026/12/02 16:33:50 Received Task: dd4f2b80-f8eb-4ce5-b867-cc5e432a9744 (Type: benchmark, attempt: 2)","At":"2026-12-02T16:33:50.398955015-05:00"}}
+{"at":"2026-12-02T16:33:50.502793554-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:50.705212264-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:50.907463249-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:51.109843205-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:51.313135298-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:51.515298754-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:51.717501803-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:51.919517585-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:52.121798952-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:52.325312894-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:52.52780112-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:52.730297041-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:52.943904875-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:53.14816301-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:53.355038066-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:53.558912575-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:53.76234132-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:53.964591653-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:54.166645387-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:54.368671379-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:54.570736775-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:54.773901085-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:54.97633305-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:55.179140659-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:55.382826366-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:55.585645819-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:55.795404503-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:55.998611571-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:56.201575466-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:56.405680221-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:56.608522579-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:56.812926772-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:57.016306314-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:57.219938358-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:57.422720656-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:57.626171106-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:57.830719285-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:58.034126173-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"at":"2026-12-02T16:33:58.236829926-05:00","connections":2,"event":"ClientRead","pg_wait_sample":"failure-3","state":"idle","type":"Client"}
+{"worker_or_coordinator_log":{"Process":"failure-3-replacement","Line":"2026/12/02 16:33:58 Task completed successfully: dd4f2b80-f8eb-4ce5-b867-cc5e432a9744 (attempt: 2)","At":"2026-12-02T16:33:58.400815763-05:00"}}
+{"failure_trial":"failure-3","kill_confirmed":"2026-12-02T16:33:41.386326046-05:00","observation_s":17.052840362,"tasks":[{"Label":"failure-3-interrupted","ID":"dd4f2b80-f8eb-4ce5-b867-cc5e432a9744","Status":"COMPLETED","WorkerID":"worker-8cce2741","Submission":"2026-12-02T16:33:41.371717355-05:00","Acknowledged":"2026-12-02T16:33:41.374261663-05:00","AcknowledgedID":"dd4f2b80-f8eb-4ce5-b867-cc5e432a9744","Attempt":2,"Starts":["2026-12-02T16:33:41.37924216-05:00","2026-12-02T16:33:50.398955015-05:00"],"Completions":["2026-12-02T16:33:58.400815763-05:00"],"StartProcesses":["failure-3-victim","failure-3-replacement"]},{"Label":"failure-3-control","ID":"4ee06351-ae48-4ba6-add2-1ace8c646b16","Status":"COMPLETED","WorkerID":"worker-8cce2741","Submission":"2026-12-02T16:33:42.387625599-05:00","Acknowledged":"2026-12-02T16:33:42.388474629-05:00","AcknowledgedID":"4ee06351-ae48-4ba6-add2-1ace8c646b16","Attempt":1,"Starts":["2026-12-02T16:33:42.391958548-05:00"],"Completions":["2026-12-02T16:33:50.397766599-05:00"],"StartProcesses":["failure-3-replacement"]}]}

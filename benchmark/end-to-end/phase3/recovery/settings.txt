@@ -1,0 +1,25 @@
+         server_version         
+--------------------------------
+ 17.12 (Debian 17.12-0+deb13u1)
+(1 row)
+
+ synchronous_commit 
+--------------------
+ on
+(1 row)
+
+ fsync 
+-------
+ on
+(1 row)
+
+ max_connections 
+-----------------
+ 100
+(1 row)
+
+ shared_buffers 
+----------------
+ 128MB
+(1 row)
+

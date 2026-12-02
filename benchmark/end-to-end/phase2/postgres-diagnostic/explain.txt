@@ -1,0 +1,30 @@
+INSERT 0 10016
+ANALYZE
+PREPARE
+BEGIN
+                                                                          QUERY PLAN                                                                           
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Update on tasks  (cost=2.67..10.69 rows=1 width=304) (actual time=0.045..0.046 rows=1 loops=1)
+   Buffers: shared hit=16
+   WAL: records=5 bytes=390
+   InitPlan 1
+     ->  Limit  (cost=0.29..2.38 rows=1 width=30) (actual time=0.012..0.013 rows=1 loops=1)
+           Buffers: shared hit=4
+           WAL: records=1 bytes=54
+           ->  LockRows  (cost=0.29..33.82 rows=16 width=30) (actual time=0.012..0.012 rows=1 loops=1)
+                 Buffers: shared hit=4
+                 WAL: records=1 bytes=54
+                 ->  Index Scan using idx_tasks_status_created on tasks tasks_1  (cost=0.29..33.66 rows=16 width=30) (actual time=0.007..0.007 rows=1 loops=1)
+                       Index Cond: ((status)::text = 'QUEUED'::text)
+                       Buffers: shared hit=3
+   ->  Index Scan using tasks_pkey on tasks  (cost=0.29..8.31 rows=1 width=304) (actual time=0.022..0.023 rows=1 loops=1)
+         Index Cond: (id = (InitPlan 1).col1)
+         Buffers: shared hit=7
+         WAL: records=1 bytes=54
+ Planning:
+   Buffers: shared hit=47 read=1
+ Planning Time: 0.210 ms
+ Execution Time: 0.102 ms
+(21 rows)
+
+ROLLBACK

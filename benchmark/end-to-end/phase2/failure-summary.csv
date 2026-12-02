@@ -1,0 +1,4 @@
+trial,observation_s,interrupted_status,interrupted_starts,observed_retries,interrupted_completions,control_status,control_completion_s
+failure-1,17.016659843,STARTED,1,0,0,COMPLETED,8.012691
+failure-2,17.03460521,STARTED,1,0,0,COMPLETED,8.01594
+failure-3,17.037602612,STARTED,1,0,0,COMPLETED,8.007957

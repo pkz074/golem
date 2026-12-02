@@ -1,0 +1,30 @@
+-[ RECORD 1 ]------------+-----------
+datid                    | 16384
+datname                  | golem_db
+numbackends              | 1
+xact_commit              | 3050
+xact_rollback            | 0
+blks_read                | 16
+blks_hit                 | 11431
+tup_returned             | 11992
+tup_fetched              | 4141
+tup_inserted             | 70
+tup_updated              | 114
+tup_deleted              | 0
+conflicts                | 0
+temp_files               | 0
+temp_bytes               | 0
+deadlocks                | 0
+checksum_failures        | 
+checksum_last_failure    | 
+blk_read_time            | 0
+blk_write_time           | 0
+session_time             | 166453.767
+active_time              | 165.941
+idle_in_transaction_time | 0.389
+sessions                 | 7
+sessions_abandoned       | 2
+sessions_fatal           | 0
+sessions_killed          | 0
+stats_reset              | 
+
