@@ -1,12 +1,14 @@
 package main
 
 import (
+	"context"
 	"database/sql"
 	"fmt"
 	"log"
 	"net"
 	"net/http"
 	"os"
+	"time"
 
 	_ "github.com/jackc/pgx/v5/stdlib"
 	"github.com/pkz074/golem/api/proto"
@@ -38,7 +40,25 @@ func main() {
 	// Dependency Injection
 	// Repository -> Service -> gRPC Adapter
 	taskRepo := postgres.NewTaskRepository(db)
-	schedulerService := services.NewSchedulerService(taskRepo)
+	schedulerService := services.NewLeaseScheduler(taskRepo)
+	recoverExpired := func() error {
+		ctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)
+		defer cancel()
+		_, err := schedulerService.RecoverExpired(ctx)
+		return err
+	}
+	if err := recoverExpired(); err != nil {
+		log.Fatalf("initialize task leases (apply migration 002): %v", err)
+	}
+	go func() {
+		ticker := time.NewTicker(250 * time.Millisecond)
+		defer ticker.Stop()
+		for range ticker.C {
+			if err := recoverExpired(); err != nil {
+				log.Printf("recover task leases: %v", err)
+			}
+		}
+	}()
 	grpcHandler := grpc.NewGRPCHandler(schedulerService)
 
 	go func() {

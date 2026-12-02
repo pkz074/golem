@@ -2,84 +2,89 @@ package worker
 
 import (
 	"context"
-	"fmt"
+	"log"
+	"time"
+
 	"github.com/pkz074/golem/api/proto"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
-	"io"
-	"log"
-	"time"
 )
 
 type Worker struct {
 	client   proto.SchedulerClient
 	workerID string
+	duration time.Duration
 }
 
 func NewWorker(workerID string) *Worker {
-	return &Worker{
-		workerID: workerID,
-	}
+	return &Worker{workerID: workerID, duration: 8 * time.Second}
 }
+
+// SetTaskDuration configures the built-in simulated executor.
+func (w *Worker) SetTaskDuration(duration time.Duration) {
+	w.duration = duration
+}
+
 func (w *Worker) Start(coordinatorAddress string) error {
-	conn, err := grpc.Dial(coordinatorAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))
+	conn, err := grpc.NewClient(coordinatorAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))
 	if err != nil {
-		log.Fatalf("did not connect: %v", err)
+		return err
 	}
-	defer func(conn *grpc.ClientConn) {
-		err := conn.Close()
-		if err != nil {
-
-		}
-	}(conn)
-
+	defer conn.Close()
 	w.client = proto.NewSchedulerClient(conn)
 	log.Printf("Worker %s connected to %s", w.workerID, coordinatorAddress)
-
 	for {
-		err := w.processStream()
-		if err != nil {
-			log.Printf("Stream disconnected: %v. Retrying in 5s...", err)
-			time.Sleep(5 * time.Second)
+		if err := w.processTask(); err != nil {
+			log.Printf("Worker %s: %v. Retrying in 500ms", w.workerID, err)
+			time.Sleep(500 * time.Millisecond)
 		}
-
 	}
 }
-func (w *Worker) processStream() error {
-	ctx := context.Background()
 
-	// open stream
+func (w *Worker) processTask() error {
+	ctx, cancel := context.WithCancel(context.Background())
+	defer cancel()
 	stream, err := w.client.ConnectWorker(ctx, &proto.WorkerConnectRequest{
-		WorkerId: w.workerID,
-		CpuCores: 4, // Just an example
+		WorkerId: w.workerID, CpuCores: 1, LeaseProtocol: true,
 	})
 	if err != nil {
 		return err
 	}
-	fmt.Printf("Waiting for tasks")
+	task, err := stream.Recv()
+	if err != nil {
+		return err
+	}
+	cancel()
 
-	// Listen for tasks coming from the server
+	if err := w.report(task, proto.TaskStatusRequest_STARTED); err != nil {
+		return err
+	}
+	log.Printf("Received Task: %s (Type: %s, attempt: %d)", task.TaskId, task.TaskType, task.Attempt)
+	execution := time.NewTimer(w.duration)
+	defer execution.Stop()
+	heartbeat := time.NewTicker(750 * time.Millisecond)
+	defer heartbeat.Stop()
 	for {
-		task, err := stream.Recv()
-		if err == io.EOF {
+		select {
+		case <-heartbeat.C:
+			if err := w.report(task, proto.TaskStatusRequest_RENEW); err != nil {
+				return err
+			}
+		case <-execution.C:
+			if err := w.report(task, proto.TaskStatusRequest_COMPLETED); err != nil {
+				return err
+			}
+			log.Printf("Task completed successfully: %s (attempt: %d)", task.TaskId, task.Attempt)
 			return nil
 		}
-		if err != nil {
-			return err
-		}
-		log.Printf("Received Task: %s (Type: %s)", task.TaskId, task.TaskType)
-		time.Sleep(8 * time.Second)
-
-		_, err = w.client.ReportTaskStatus(ctx, &proto.TaskStatusRequest{
-			TaskId:   task.TaskId,
-			WorkerId: w.workerID,
-			Status:   proto.TaskStatusRequest_COMPLETED,
-		})
-		if err != nil {
-			return err
-		} else {
-			log.Printf("Task completed successfully: %s", task.TaskId)
-		}
-
 	}
+}
+
+func (w *Worker) report(task *proto.TaskEvent, state proto.TaskStatusRequest_Status) error {
+	ctx, cancel := context.WithTimeout(context.Background(), time.Second)
+	defer cancel()
+	_, err := w.client.ReportTaskStatus(ctx, &proto.TaskStatusRequest{
+		TaskId: task.TaskId, WorkerId: w.workerID, AttemptToken: task.AttemptToken, Status: state,
+	})
+	return err
 }
