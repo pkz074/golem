@@ -1,0 +1,27 @@
+?   	github.com/pkz074/golem/api/proto	[no test files]
+testing: warning: no tests to run
+PASS
+ok  	github.com/pkz074/golem/benchmark	1.007s [no tests to run]
+?   	github.com/pkz074/golem/cmd/cli	[no test files]
+?   	github.com/pkz074/golem/cmd/coordinator	[no test files]
+?   	github.com/pkz074/golem/cmd/worker	[no test files]
+=== RUN   TestConnectWorkerSendsOneAttempt
+--- PASS: TestConnectWorkerSendsOneAttempt (0.00s)
+=== RUN   TestConnectWorkerStopsOnDisconnect
+--- PASS: TestConnectWorkerStopsOnDisconnect (0.00s)
+=== RUN   TestReportRejectsMissingAndStaleTokens
+--- PASS: TestReportRejectsMissingAndStaleTokens (0.00s)
+PASS
+ok  	github.com/pkz074/golem/internal/adapters/grpc	1.010s
+=== RUN   TestLeaseCapacityAndConcurrentWorkers
+--- PASS: TestLeaseCapacityAndConcurrentWorkers (0.05s)
+=== RUN   TestLeaseRecoveryFencesEarlierAttempts
+--- PASS: TestLeaseRecoveryFencesEarlierAttempts (0.01s)
+=== RUN   TestDuplicateCompletionIsIdempotent
+--- PASS: TestDuplicateCompletionIsIdempotent (0.01s)
+PASS
+ok  	github.com/pkz074/golem/internal/adapters/repository/postgres	1.072s
+?   	github.com/pkz074/golem/internal/core/domain	[no test files]
+?   	github.com/pkz074/golem/internal/core/ports	[no test files]
+?   	github.com/pkz074/golem/internal/core/services	[no test files]
+?   	github.com/pkz074/golem/internal/worker	[no test files]

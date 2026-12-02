@@ -1,0 +1,10 @@
+version,trial,status,observation_s,attempt_starts,observed_retries,kill_to_retry_s,kill_to_completion_s,control_completed
+phase2,failure-1,STARTED,17.016659843,1,0,,,True
+phase2,failure-2,STARTED,17.03460521,1,0,,,True
+phase2,failure-3,STARTED,17.037602612,1,0,,,True
+phase3,failure-1,COMPLETED,17.016403891,2,1,9.009171,17.010776,True
+phase3,failure-2,STARTED,17.01154379,2,1,9.010754,,True
+phase3,failure-3,STARTED,17.011700329,2,1,9.009787,,True
+phase3-extended,failure-1,COMPLETED,17.026079822,2,1,9.02327,17.024788,True
+phase3-extended,failure-2,COMPLETED,17.01707375,2,1,9.010278,17.011704,True
+phase3-extended,failure-3,COMPLETED,17.052840362,2,1,9.012629,17.014489,True

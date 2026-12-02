@@ -1,0 +1,1 @@
+Setup stopped before EXPLAIN because psql treated the double quotes in the include path literally. The supplied script uses a relative include from the output directory.

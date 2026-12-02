@@ -1,0 +1,43 @@
+fff7a7c1541173ff4c1b894a770d84168c419558
+go version go1.26.3 linux/amd64
+         server_version         
+--------------------------------
+ 17.12 (Debian 17.12-0+deb13u1)
+(1 row)
+
+ synchronous_commit 
+--------------------
+ on
+(1 row)
+
+ fsync 
+-------
+ on
+(1 row)
+
+goos: linux
+goarch: amd64
+pkg: github.com/pkz074/golem/benchmark
+cpu: AMD EPYC 9V45 96-Core Processor                
+BenchmarkPostgresTaskLifecycle     	    9048	    118901 ns/op	         0 claim-retries/op	    3032 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle     	    6302	    120861 ns/op	         0 claim-retries/op	    3033 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle     	    8678	    130007 ns/op	         0 claim-retries/op	    3032 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle     	    6825	    114086 ns/op	         0 claim-retries/op	    3033 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle     	    8508	     95420 ns/op	         0 claim-retries/op	    3032 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle-4   	   15572	     49603 ns/op	         0.005266 claim-retries/op	    3125 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle-4   	   18376	     56865 ns/op	         0.005605 claim-retries/op	    3109 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle-4   	   16453	     53102 ns/op	         0.004072 claim-retries/op	    3107 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle-4   	   17893	     51519 ns/op	         0.004695 claim-retries/op	    3118 B/op	      72 allocs/op
+BenchmarkPostgresTaskLifecycle-4   	   16375	     51467 ns/op	         0.005191 claim-retries/op	    3114 B/op	      72 allocs/op
+BenchmarkSubmitService             	 7618240	       118.0 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService             	 7774372	       117.3 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService             	 7765243	       117.9 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService             	 7739511	       129.3 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService             	 7073845	       116.0 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	15986692	        63.67 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	13020900	        69.62 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	13054860	        64.54 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	12541695	        63.31 ns/op	     144 B/op	       1 allocs/op
+BenchmarkSubmitService-4           	14018406	        69.84 ns/op	     144 B/op	       1 allocs/op
+PASS
+ok  	github.com/pkz074/golem/benchmark	24.337s

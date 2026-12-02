@@ -1,0 +1,4 @@
+wait_type,wait_event,state,connection_samples
+Client,ClientRead,idle,5010
+none,none,idle,3
+none,none,active,2
